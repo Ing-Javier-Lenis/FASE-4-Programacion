@@ -1,0 +1,55 @@
+2026-10-31 18:19:31,433 | INFO | Cliente registrado: C001.
+2026-10-31 18:19:31,434 | INFO | Cliente registrado: C002.
+2026-10-31 18:19:31,435 | ERROR | Operación 3: registro inválido de cliente.
+Traceback (most recent call last):
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 340, in ejecutar_demostracion
+    sistema.registrar_cliente(Cliente("C003", "X", "correo-invalido", "123"))
+                              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 74, in __init__
+    self.nombre = nombre
+    ^^^^^^^^^^^
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 85, in nombre
+    raise DatosInvalidosError("El nombre debe contener al menos 2 caracteres.")
+DatosInvalidosError: El nombre debe contener al menos 2 caracteres.
+2026-10-31 18:19:31,452 | INFO | Servicio registrado: S001.
+2026-10-31 18:19:31,452 | INFO | Servicio registrado: S002.
+2026-10-31 18:19:31,452 | INFO | Servicio registrado: S003.
+2026-10-31 18:19:31,453 | INFO | Reserva creada: R001.
+2026-10-31 18:19:31,453 | INFO | Reserva R001 confirmada para cliente C001.
+2026-10-31 18:19:31,453 | INFO | Reserva R001 procesada. Costo: 150000.00 COP.
+2026-10-31 18:19:31,454 | INFO | Finalizó intento de procesamiento de reserva R001.
+2026-10-31 18:19:31,454 | ERROR | Operación 9: reserva con cliente no registrado.
+Traceback (most recent call last):
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 369, in ejecutar_demostracion
+    sistema.crear_reserva(Reserva("R002", cliente_externo, equipo, 2))
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 288, in crear_reserva
+    raise ElementoNoEncontradoError("El cliente no está registrado en el sistema.")
+ElementoNoEncontradoError: El cliente no está registrado en el sistema.
+2026-10-31 18:19:31,535 | ERROR | Operación 10: duración inválida.
+Traceback (most recent call last):
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 376, in ejecutar_demostracion
+    Reserva("R003", cliente2, asesoria, 0)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 217, in __init__
+    raise DatosInvalidosError("La duración debe ser positiva.")
+DatosInvalidosError: La duración debe ser positiva.
+2026-10-31 18:19:31,537 | INFO | Reserva creada: R004.
+2026-10-31 18:19:31,537 | INFO | Reserva R004 cancelada.
+2026-10-31 18:19:31,537 | ERROR | Operación 12: procesamiento no permitido.
+Traceback (most recent call last):
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 388, in ejecutar_demostracion
+    reserva2.procesar(1)
+    ~~~~~~~~~~~~~~~~~^^^
+  File "c:\Users\USUARIO\Documents\python\Nueva_Empresa_FJ\Software.py", line 240, in procesar
+    raise OperacionNoPermitidaError("La reserva debe estar confirmada antes de procesarse.")
+OperacionNoPermitidaError: La reserva debe estar confirmada antes de procesarse.
+2026-11-29 08:05:04,440 | INFO | Cliente registrado: C001.
+2026-11-29 08:05:04,441 | INFO | Cliente registrado: C002.
+2026-11-29 08:05:04,443 | INFO | Servicio registrado: S001.
+2026-11-29 08:05:04,443 | INFO | Servicio registrado: S002.
+2026-11-29 08:05:04,444 | INFO | Servicio registrado: S003.
+2026-11-29 08:05:04,444 | INFO | Reserva creada: R001.
+2026-11-29 08:05:04,444 | INFO | Reserva R001 confirmada para cliente C001.
+2026-11-29 08:05:04,444 | INFO | Reserva R001 procesada. Costo: 150000.00 COP.
+2026-11-29 08:05:04,445 | INFO | Finalizó intento de procesamiento de reserva R001.
